@@ -5,7 +5,27 @@ import ListComponent from "../components/generics/listComponent";
 import HorizontalComponent from "../components/generics/horizontalComponent";
 import ImageComponent from "../components/generics/imageComponent";
 
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube-nocookie.com/embed/ggXHeP8vyKA?si=VT273ImOqZwtQHvY&amp;controls=0"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen
+></iframe>;
 const news = [
+  [
+    "8 December 2026",
+    <div>
+      <VideoComponent src="https://www.youtube-nocookie.com/embed/ggXHeP8vyKA" />
+      <p>
+        Param Parmar gave us a guest lecture on Functional Programming in
+        Financial Markets for our undergraduate Functional Programming unit.
+      </p>
+    </div>,
+  ],
   [
     "17 September 2026",
     <div>
