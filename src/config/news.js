@@ -27,6 +27,57 @@ const news = [
     </div>,
   ],
   [
+    "November 2026",
+    "Members of the group are making substantial contributions to the research community through peer-review service. Sam and Meng are on the PC of OOPSLA 2027; Alex, Steven and Wenjia on the PC of PLDI 2027; and Sam on the PC of ICFP 2027.",
+  ],
+  [
+    "November 2026",
+    <div>
+      Three papers from the group will appear in POPL'27:
+      <ul>
+        <li>
+          <a
+            href="https://popl27.sigplan.org/details/POPL-2027-popl-research-papers/106/A-Logical-Interpretation-of-Two-Sided-Type-Systems"
+            target="_blank"
+            rel="noreferrer"
+          >
+            A Logical Interpretation of Two-Sided Type Systems
+          </a>
+          , by <i>Celia Mengyue Li</i>, <i>Steven Ramsay</i>
+        </li>
+        <li>
+          <a
+            href="https://popl27.sigplan.org/details/POPL-2027-popl-research-papers/10/CIRT-Calculus-of-Inductive-Refinement-Types"
+            target="_blank"
+            rel="noreferrer"
+          >
+            CIRT: Calculus of Inductive Refinement Types
+          </a>
+          , by Alessio Ferrarini, Niki Vazou, <i>Alex Kavvos</i>
+        </li>
+        <li>
+          <a
+            href="https://popl27.sigplan.org/details/POPL-2027-popl-research-papers/22/Proof-Repair-and-Co-algebra-Equivalences"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Proof Repair and (Co)algebra Equivalences
+          </a>
+          , by Everett Plante, Eric Paul, Cosmo Viola, <i>Alex Kavvos</i>, Talia
+          Ringer
+        </li>
+      </ul>
+    </div>,
+  ],
+  [
+    "October 2026",
+    "Ruifeng Fu has started as a PhD student in the group. Welcome Ruifeng!",
+  ],
+  [
+    "October 2026",
+    "Congratulations to Piotr Kozicki who passed his MScR viva, with a thesis entitled 'Relational Stone-type Dualities and Logic'!",
+  ],
+  [
     "17 September 2026",
     <div>
       <VideoComponent src="https://www.youtube-nocookie.com/embed/ndUVM28-J-s" />
